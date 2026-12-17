@@ -1,0 +1,9 @@
+Id,FirstName,LastName,Email,DateOfBirth,Department
+1,John,Doe,john.doe@example.com,1985-05-12,Engineering
+2,Jane,Smith,,1990-08-24,HR
+3,Bob,Johnson,bob.j@example.com,2010-12-01,Sales
+4,Alice,Williams,alice.w@example.com,1982-03-15,Marketing
+5,,Taylor,error@example.com,1975-11-22,Engineering
+6,Charlie,Brown,charlie.b@example.com,1995-07-09,Finance
+7,Eve,Davis,eve.d@example.com,1988-02-28,Sales
+8,Mallory,Wilson,mal.w_example.com,1992-06-14,HR
